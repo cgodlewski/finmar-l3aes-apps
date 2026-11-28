@@ -2,3 +2,6 @@
 !.gitignore
 !docs/
 !docs/**
+
+!tests/
+!tests/**
